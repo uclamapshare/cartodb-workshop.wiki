@@ -8,7 +8,7 @@
 2. Choose "Data library", then click on the search (magnifying glass)
     <img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.43.50%20AM.jpg" width=400>
 3. In the search box, enter "earthquake"
-4. Find the dataset titled “Realtime Earthquakes” provided by the U.S. Geological Survey. Click on it and press the Create Map button.
+4. Find the dataset titled “Realtime Earthquakes” provided by the U.S. Geological Survey. Click on it and press the Create Map button. <br>
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.49.01%20AM.jpg">
 
 ### DATA vs MAP
